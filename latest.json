@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.11.21.1",
-  "file": "bundles/beats-map-2026.11.21.1.zip",
-  "sha256": "2306d3e569fdbfc64604d184b1ee2730e5aad9e3939659dbd7120b19ba0d9d10",
-  "size": 430127,
-  "created": "2026-11-20T19:47:13Z",
+  "version": "2026.11.26.1",
+  "file": "bundles/beats-map-2026.11.26.1.zip",
+  "sha256": "49cbbd96267b16d3f1aee20efaa0799864de9f14bf3ea7ef6bb43801777e5f32",
+  "size": 446278,
+  "created": "2026-11-26T12:25:26Z",
   "min_agent_version": null,
   "latest_agent_version": "0.1.26",
-  "notes": "Updated maps (rtt priority routing, new shelfout SKU analysis, joins, eval cases)"
+  "notes": "New map: shelf-out (churn) SKU log live_churn_sku (weekly shelf-out history, repeat shelf-outs, liquidation and sales-after-shelf-out), its joins and eval cases; buyer churn routing"
 }
