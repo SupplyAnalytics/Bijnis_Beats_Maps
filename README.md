@@ -1,5 +1,7 @@
 # Bijnis Beats: published knowledge maps
 
+**BEATS** = **Business Engine for Answers, Thinking & Strategy**.
+
 This repository holds only the **signed knowledge-map bundles** that Beats laptops download by themselves.
 
 * `latest.json` names the newest bundle.
