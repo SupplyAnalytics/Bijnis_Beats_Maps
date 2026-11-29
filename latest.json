@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.11.26.1",
-  "file": "bundles/beats-map-2026.11.26.1.zip",
-  "sha256": "49cbbd96267b16d3f1aee20efaa0799864de9f14bf3ea7ef6bb43801777e5f32",
-  "size": 446278,
-  "created": "2026-11-26T12:25:26Z",
+  "version": "2026.11.29.1",
+  "file": "bundles/beats-map-2026.11.29.1.zip",
+  "sha256": "85bd83f500c70d9e1d3a2737770deb4dac45da1c767c376f03727cd320fecc9c",
+  "size": 657205,
+  "created": "2026-11-29T14:33:25Z",
   "min_agent_version": null,
-  "latest_agent_version": "0.1.26",
-  "notes": "New map: shelf-out (churn) SKU log live_churn_sku (weekly shelf-out history, repeat shelf-outs, liquidation and sales-after-shelf-out), its joins and eval cases; buyer churn routing"
+  "latest_agent_version": "0.1.29",
+  "notes": "16 new maps: landing price log, DAU/MAU, 13 app events, UTM installs; 262 column types synced to Trino; signup and shelfout fixes"
 }
