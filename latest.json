@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.11.29.1",
-  "file": "bundles/beats-map-2026.11.29.1.zip",
-  "sha256": "85bd83f500c70d9e1d3a2737770deb4dac45da1c767c376f03727cd320fecc9c",
-  "size": 657205,
-  "created": "2026-11-29T14:33:25Z",
+  "version": "2026.11.30.1",
+  "file": "bundles/beats-map-2026.11.30.1.zip",
+  "sha256": "71b59fc0d836b49c4bbd78ab445fd33b7dc5bc254f9f3128076cf59b1577a064",
+  "size": 663650,
+  "created": "2026-11-30T13:38:06Z",
   "min_agent_version": null,
-  "latest_agent_version": "0.1.29",
-  "notes": "16 new maps: landing price log, DAU/MAU, 13 app events, UTM installs; 262 column types synced to Trino; signup and shelfout fixes"
+  "latest_agent_version": "0.1.30",
+  "notes": "251 answered-before routing examples and 16 value columns (routing_examples.yaml); delivered GMV examples point to day_level_incremental_data"
 }
