@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.12.09.1",
-  "file": "bundles/beats-map-2026.12.09.1.zip",
-  "sha256": "dc880d722417b0fcc67fcc0f20c0e8e2a93e5ad55ee8fb9d874d9f10cd6d6d9a",
-  "size": 714335,
-  "created": "2026-12-09T12:50:39Z",
+  "version": "2026.12.09.2",
+  "file": "bundles/beats-map-2026.12.09.2.zip",
+  "sha256": "6d11bf3c1cf8cb315d55cc6df43f3d3cb14a337dc59782d4e2d3e7543cbd28d2",
+  "size": 721916,
+  "created": "2026-12-09T14:10:36Z",
   "min_agent_version": null,
-  "latest_agent_version": "0.1.31",
-  "notes": "Map 2026.12.09.1: 3 new tables (lot return attribution, trader reward ledger, DS vs non-DS working capital), NDR rate and DTO QC additions, 8 operations pendency types, 7 new joins. Lot inventory value corrected to SUM(price)."
+  "latest_agent_version": "0.1.32",
+  "notes": "Map 2026.12.09.2: slot tables registered (work on older programs too), slot and pendency routing fixes, ageing and working-days triggers, 3 joins."
 }
