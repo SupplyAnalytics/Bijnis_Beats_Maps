@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.11.30.1",
-  "file": "bundles/beats-map-2026.11.30.1.zip",
-  "sha256": "71b59fc0d836b49c4bbd78ab445fd33b7dc5bc254f9f3128076cf59b1577a064",
-  "size": 663650,
-  "created": "2026-11-30T13:38:06Z",
+  "version": "2026.12.09.1",
+  "file": "bundles/beats-map-2026.12.09.1.zip",
+  "sha256": "dc880d722417b0fcc67fcc0f20c0e8e2a93e5ad55ee8fb9d874d9f10cd6d6d9a",
+  "size": 714335,
+  "created": "2026-12-09T12:50:39Z",
   "min_agent_version": null,
-  "latest_agent_version": "0.1.30",
-  "notes": "251 answered-before routing examples and 16 value columns (routing_examples.yaml); delivered GMV examples point to day_level_incremental_data"
+  "latest_agent_version": "0.1.31",
+  "notes": "Map 2026.12.09.1: 3 new tables (lot return attribution, trader reward ledger, DS vs non-DS working capital), NDR rate and DTO QC additions, 8 operations pendency types, 7 new joins. Lot inventory value corrected to SUM(price)."
 }
