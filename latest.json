@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.12.09.2",
-  "file": "bundles/beats-map-2026.12.09.2.zip",
-  "sha256": "6d11bf3c1cf8cb315d55cc6df43f3d3cb14a337dc59782d4e2d3e7543cbd28d2",
-  "size": 721916,
-  "created": "2026-12-09T14:10:36Z",
+  "version": "2026.12.10.1",
+  "file": "bundles/beats-map-2026.12.10.1.zip",
+  "sha256": "e44c8a54e95da03cc07ee368ccd685cc1aad6cc04d9a75d2419e184ea04e81c6",
+  "size": 722586,
+  "created": "2026-12-10T13:32:53Z",
   "min_agent_version": null,
-  "latest_agent_version": "0.1.32",
-  "notes": "Map 2026.12.09.2: slot tables registered (work on older programs too), slot and pendency routing fixes, ageing and working-days triggers, 3 joins."
+  "latest_agent_version": "0.1.33",
+  "notes": "Better routing wording for 17 tables, two new checked joins, prebook RTO routing fix."
 }
