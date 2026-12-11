@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026.12.10.1",
-  "file": "bundles/beats-map-2026.12.10.1.zip",
-  "sha256": "e44c8a54e95da03cc07ee368ccd685cc1aad6cc04d9a75d2419e184ea04e81c6",
-  "size": 722586,
-  "created": "2026-12-10T13:32:53Z",
+  "version": "2026.12.11.1",
+  "file": "bundles/beats-map-2026.12.11.1.zip",
+  "sha256": "e969f9637f52d80456444fce6c4193d96a7ada6f708c49111ddfb6262cb41c69",
+  "size": 756389,
+  "created": "2026-12-11T17:50:17Z",
   "min_agent_version": null,
-  "latest_agent_version": "0.1.33",
-  "notes": "Better routing wording for 17 tables, two new checked joins, prebook RTO routing fix."
+  "latest_agent_version": "0.1.34",
+  "notes": "New: darkstore inventory history log and stock transfer tables. Request flow adds CDL review statuses and 11 columns. Working capital days (darkstore vs non-darkstore)."
 }
